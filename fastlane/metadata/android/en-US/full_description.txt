@@ -1,0 +1,12 @@
+<p>Control your <b>Pioneer</b> home-theater receiver over Wi-Fi: a free, open-source alternative to the discontinued iControlAV5 app.</p>
+<ul>
+<li>Volume (rotary knob, phone volume keys), mute, power</li>
+<li>All inputs, with their custom names</li>
+<li>Listening modes: Auto, Direct, Dolby Pro Logic II/IIx/IIz, DTS Neo:6/Neo:X, Stereo, Advanced Surround</li>
+<li>Audio settings: bass/treble, Sound Retriever, Phase Control, dialog enhancement, night mode, loudness, EQ, sound delay, virtual speakers</li>
+<li>MCACC M1–M6, channel levels, speakers A/B, HDMI output</li>
+<li>FM/AM tuner, network/USB/Bluetooth playback, Zone 2, on-screen menu, sleep timer, scenes</li>
+<li>Automatic receiver discovery</li>
+</ul>
+<p>Tested with the Pioneer VSX-923; likely compatible with most networked Pioneer receivers from about 2010–2016 (ports 8102/23). The interface is currently in French.</p>
+<p>Independent project, not affiliated with Pioneer or Onkyo.</p>

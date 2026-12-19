@@ -1,0 +1,1 @@
+First public release: full remote control, automatic receiver discovery.

@@ -1,0 +1,12 @@
+<p>Pilotez votre ampli home-cinéma <b>Pioneer</b> en Wi-Fi : une alternative gratuite et open source à l'application iControlAV5, qui n'est plus disponible.</p>
+<ul>
+<li>Volume (bouton rotatif, touches volume du téléphone), muet, marche/arrêt</li>
+<li>Toutes les sources, avec leurs noms personnalisés</li>
+<li>Modes d'écoute : Auto, Direct, Dolby Pro Logic II/IIx/IIz, DTS Neo:6/Neo:X, Stéréo, Advanced Surround</li>
+<li>Réglages audio : graves/aigus, Sound Retriever, Phase Control, dialogues, mode nuit, loudness, égaliseur, retard du son, enceintes virtuelles</li>
+<li>MCACC M1–M6, niveaux des enceintes, enceintes A/B, sortie HDMI</li>
+<li>Radio FM/AM, lecture réseau/USB/Bluetooth, zone 2, menu à l'écran, minuterie de veille, scènes</li>
+<li>Recherche automatique de l'ampli sur le réseau</li>
+</ul>
+<p>Testé avec le Pioneer VSX-923 ; probablement compatible avec la plupart des amplis Pioneer en réseau d'environ 2010 à 2016 (ports 8102/23).</p>
+<p>Projet indépendant, non affilié à Pioneer ni Onkyo.</p>

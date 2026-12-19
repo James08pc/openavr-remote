@@ -1,0 +1,39 @@
+plugins { id 'com.android.application' }
+
+// Signature de publication : lue depuis keystore.properties (jamais publié sur GitHub).
+def keyProps = new Properties()
+def keyFile = rootProject.file('keystore.properties')
+if (keyFile.exists()) keyFile.withInputStream { keyProps.load(it) }
+
+android {
+    namespace 'fr.openavr.remote'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'fr.openavr.remote'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+    }
+    signingConfigs {
+        release {
+            if (keyFile.exists()) {
+                storeFile rootProject.file(keyProps['storeFile'])
+                storePassword keyProps['storePassword']
+                keyAlias keyProps['keyAlias']
+                keyPassword keyProps['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false   // garde les méthodes appelées par l'interface (WebView)
+            if (keyFile.exists()) signingConfig signingConfigs.release
+        }
+    }
+    // L'interface est partagée avec la version Windows (dossier web/ à la racine)
+    sourceSets { main { assets.srcDirs = ['../../web'] } }
+    androidResources { ignoreAssetsPattern '!*.go' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    dependenciesInfo { includeInApk false; includeInBundle false }   // demandé par F-Droid
+}

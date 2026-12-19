@@ -1,0 +1,12 @@
+# Clés de signature : NE JAMAIS PUBLIER
+*.jks
+*.keystore
+keystore.properties
+
+# Fichiers générés
+dist/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+windows/*.syso
