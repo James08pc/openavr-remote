@@ -1,5 +1,8 @@
 # Historique
 
+## À venir
+- Windows : le serveur local refuse les requêtes passant par un autre nom de site (DNS rebinding).
+
 ## 1.0.0
 - Première version publique (Android et Windows).
 - Recherche automatique de l'ampli sur le réseau.
