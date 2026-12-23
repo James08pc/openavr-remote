@@ -246,6 +246,18 @@ func api(fn func(string)) http.HandlerFunc {
 	}
 }
 
+// localOnly refuse les noms de site qui pointent vers 127.0.0.1 (DNS rebinding) : pour le navigateur,
+// un tel site serait « le même » que l'application et pourrait envoyer l'en-tête X-Amp.
+func localOnly(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.Host != listenAddr {
+			http.Error(w, "forbidden", http.StatusForbidden)
+			return
+		}
+		next.ServeHTTP(w, r)
+	})
+}
+
 func events(w http.ResponseWriter, r *http.Request) {
 	fl, ok := w.(http.Flusher)
 	if !ok {
@@ -347,7 +359,7 @@ func main() {
 	}))
 	mux.HandleFunc("/api/send", api(h.send))
 	mux.HandleFunc("/api/discover", api(discover))
-	go http.Serve(ln, mux)
+	go http.Serve(ln, localOnly(mux))
 	openWindow(url)
 
 	// Quitte quand la fenêtre est fermée depuis un moment
