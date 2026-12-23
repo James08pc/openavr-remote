@@ -1,6 +1,6 @@
 # Historique
 
-## À venir
+## 1.0.1 (Windows)
 - Windows : le serveur local refuse les requêtes passant par un autre nom de site (DNS rebinding).
 
 ## 1.0.0

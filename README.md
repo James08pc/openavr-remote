@@ -9,10 +9,10 @@ Pilotez votre ampli home-cinéma Pioneer en Wi-Fi depuis votre téléphone Andro
 
 ## ⬇️ Télécharger
 
-| Appareil | Fichier (version 1.0.0) |
+| Appareil | Fichier |
 |---|---|
-| Android 7 ou plus récent | 👉 **[OpenAVR-Remote.apk](../../raw/main/telechargements/OpenAVR-Remote.apk)** |
-| Windows 10 / 11 | 👉 **[OpenAVR-Remote.exe](../../raw/main/telechargements/OpenAVR-Remote.exe)** |
+| Android 7 ou plus récent (version 1.0.0) | 👉 **[OpenAVR-Remote.apk](../../raw/main/telechargements/OpenAVR-Remote.apk)** |
+| Windows 10 / 11 (version 1.0.1) | 👉 **[OpenAVR-Remote.exe](../../raw/main/telechargements/OpenAVR-Remote.exe)** |
 
 Gratuit, sans publicité, sans compte, sans collecte de données.
 

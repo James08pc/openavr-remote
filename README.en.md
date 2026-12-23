@@ -9,7 +9,7 @@ Control your Pioneer home-theater receiver over Wi-Fi from your Android phone or
 
 ## ⬇️ Download
 
-👉 **[OpenAVR-Remote.apk](../../raw/main/telechargements/OpenAVR-Remote.apk)** (Android 7+) · **[OpenAVR-Remote.exe](../../raw/main/telechargements/OpenAVR-Remote.exe)** (Windows 10/11) — version 1.0.0
+👉 **[OpenAVR-Remote.apk](../../raw/main/telechargements/OpenAVR-Remote.apk)** (Android 7+, version 1.0.0) · **[OpenAVR-Remote.exe](../../raw/main/telechargements/OpenAVR-Remote.exe)** (Windows 10/11, version 1.0.1)
 
 Free, no ads, no account, no tracking. *(The app interface is currently in French; an English translation is planned — contributions welcome!)*
 
